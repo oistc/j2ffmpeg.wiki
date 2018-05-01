@@ -1,0 +1,1 @@
+J2ffmpeg 是由Java为底层开发的ffmpeg封装包，先将FFmpeg使用GCC编译成功后，然后封装进Java工具包中，然后对其调用接口。目前支持的有Windows平台、Linux 64位 2.6.32内核。
